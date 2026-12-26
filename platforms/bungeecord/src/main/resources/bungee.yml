@@ -1,0 +1,7 @@
+name: SNK-CORE
+version: 1.0.0-SNAPSHOT
+author: TwiDev
+main: eu.snk.proxy.CoreBungee
+
+depends:
+  - SwiftLogin

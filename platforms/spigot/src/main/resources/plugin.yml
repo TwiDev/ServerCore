@@ -1,0 +1,51 @@
+name: SNK-CORE
+version: 1.2.0.0
+author: TwiDev
+main: eu.snk.spigot.CoreSpigot
+api-version: 1.13
+depend:
+  - ProtocolLib
+  - SwiftLogin
+
+commands:
+  reward:
+    aliases:
+      - rank
+      - claim
+  artemispigot:
+    permission:
+      admin.artemis
+  merci:
+    aliases:
+      - ty
+      - thank
+  collectible:
+    aliases:
+      - use
+      - achats
+      - loot
+  store:
+    aliases:
+      - shop
+      - boutique
+  admin:
+  vanish:
+  cmd:
+  mod:
+  friends:
+    aliases:
+      - f
+      - friend
+      - amis
+  settings:
+  pack:
+    aliases:
+      - texture
+  api:
+    aliases:
+      - sync
+      - helios
+  profil:
+    aliases:
+      - switch
+      - profile

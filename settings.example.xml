@@ -1,0 +1,10 @@
+<!-- Copy this file to ~/.m2/settings.xml. The credentials come from environment variables: never write them here -->
+<settings>
+    <servers>
+        <server>
+            <id>private-releases</id>
+            <username>${env.MAVEN_REPOSITORY_USERNAME}</username>
+            <password>${env.MAVEN_REPOSITORY_PASSWORD}</password>
+        </server>
+    </servers>
+</settings>

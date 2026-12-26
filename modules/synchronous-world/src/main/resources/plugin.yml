@@ -1,0 +1,12 @@
+name: synchronous-world
+author: TwiDev
+version: 1.0.0
+main: eu.snk.modules.syncworld.SyncWorld
+# The API and the messages are in the main plugin
+depend:
+  - SNK-CORE
+
+commands:
+  syncworld:
+    description: "Syncworld main command"
+    permission: syncworld.command

@@ -1,0 +1,1285 @@
+# Texts shown to the players of the network.
+#
+# This file is copied into the folder of the plugin when the server starts for the first time: edit the copy, then restart the server.
+#
+#   Colors       & followed by a color code: &a is green, &l is bold, &r removes the format.
+#   Variables    The words between braces, such as {player}, are replaced by the plugin. They can be moved or removed.
+#   Lines        A text on several lines starts with "|-". In a text between quotes, \n starts a new line.
+#   Missing text If a text is removed from the copy, the default text is used.
+#
+# To translate the network, copy this file with another name, such as lang/en.yml, and set the environment variable SNK_LANG to "en".
+
+# Name of the network, displayed before many messages. Written {prefix} in the other texts
+prefix: "&7SNK&9Fr&fan&cce &8&l» &7"
+
+# Addresses opened when a player clicks on a message
+links:
+  discord-invite: "https://discord.gg/snkfrance"
+  store: "https://store.snkfrance.fr"
+  discord: "https://discord.snkfrance.fr"
+
+# Notifications in the corner of the screen
+notification:
+  title: "Notification"
+
+# Dates and durations
+time:
+  permanent: "permanent"
+  duration: "{days}{hours}{minutes}m{seconds}"
+  days: "{value}d "
+  hours: "{value}h "
+  seconds: " {value}s"
+  unit:
+    days: "j "
+    hours: "h "
+    minutes: "m "
+    seconds: "s"
+
+# Errors shared by the commands
+command:
+  syntax-error: "&cErreur de syntaxe : /{command} {arguments}"
+  cooldown: "&cVeuillez attendre encore {time} avant d'exécuter la commande"
+  illegal-argument: "Illegal argument"
+  player-never-connected: "La target ne s'est jamais connecté."
+  no-permission-staff: "Vous n'avez pas la permission d'effectuer cette commande."
+  game-server-only: "&c&l✘ &cVous devez exécuter cette commande sur un serveur de jeu."
+  prefix: "&7SNK&9Fr&fan&cce &8&l» &7 "
+  no-permission: "&cVous n'avez pas la permission d'exécuter cette commande"
+
+# Buttons shared by the menus
+menu:
+  bedrock-unavailable: |-
+    &cNous n'avons pas trouvé d'adaptation Bedrock pour cette interface
+
+    &7Cela vous cause problème ?
+    &7Dites-le nous ! &bdiscord.gg/snkfrance
+  bedrock-unavailable-title: "Aucune interface"
+  back: "&6&l» &eRetour"
+  next-page: "&ePage suivante"
+  previous-page: "&ePage précédente"
+
+# Signs where the player writes a text
+sign:
+  new-name-1: "Entrez votre"
+  new-name-2: "nouveau nom"
+
+# Shape of the large messages: title, lines and buttons
+paragraph:
+  header: "  &e&l{author} &7- &f{title}"
+  line: " &7&l❘&r&f {line}"
+  click: " &8(&7Clique&8)"
+  spigot-line: " &7&l❘&r&f {line}"
+
+# Ranks: text before the name, color of the messages in the chat, symbol. The symbols are drawn by the resource pack
+ranks:
+  administrator:
+    prefix: "❥ &c"
+    chat-color: "&f"
+    symbol: "❥"
+  responsable:
+    prefix: "✸ &c"
+    chat-color: "&f"
+    symbol: "✸"
+  moderatorplus:
+    prefix: "✿ &9"
+    chat-color: "&f"
+    symbol: "✿"
+  moderator:
+    prefix: "\uE082 &3"
+    chat-color: "&f"
+    symbol: "\uE082"
+  developer:
+    prefix: "❢ &6"
+    chat-color: "&f"
+    symbol: "❢"
+  builder:
+    prefix: "♀ &2"
+    chat-color: "&f"
+    symbol: "♀"
+  content:
+    prefix: "ᚉ &6"
+    chat-color: "&f"
+    symbol: "ᚉ"
+  guide:
+    prefix: "\uE084 &b"
+    chat-color: "&f"
+    symbol: "\uE084"
+  friend:
+    prefix: "ᚧ &5"
+    chat-color: "&f"
+    symbol: "ᚧ"
+  media:
+    prefix: "õ &6"
+    chat-color: "&f"
+    symbol: "õ"
+  subscriber:
+    prefix: "\U0001F8FF &3"
+    chat-color: "&3"
+    symbol: "\U0001F8FF"
+  premium:
+    prefix: "Ƞ &e"
+    chat-color: "&e"
+    symbol: "Ƞ"
+  support:
+    prefix: "ฉ &a"
+    chat-color: "&a"
+    symbol: "ฉ"
+  beta:
+    prefix: "♭ &d"
+    chat-color: "&f"
+    symbol: "♭"
+  player:
+    prefix: "\uE085 &7"
+    chat-color: "&7"
+    symbol: "\uE085"
+
+# Proxy: connection to a server
+proxy:
+  player-offline: "&cCe joueur n'est pas connecté"
+  no-server-found: "&c&l✘ &cNous n'avons pas trouvé de serveur sur lequel vous connecter."
+  connecting: "&8&l» &7Connexion en cours sur le serveur &a{server}&7."
+
+# Servers
+server:
+  unknown: "&cCe serveur n'existe pas"
+
+# Proxy: connection refused, errors
+login:
+  title: |
+    &4&lSNK FRANCE NETWORK&r
+  not-synchronized: "&cVos données ne sont pas synchronisées"
+  uuid-already-used: "Une personne est déjà connectée avec cet UUID"
+  server-full: |-
+    {title}&cLe serveur est plein... :O
+
+    &7Impossible de vous connecter au serveur
+    &7car il a atteint sa capacité maximale
+
+    &cPlus d'informations
+
+    &7Achetez le grade Premium du serveur
+    &7Pour toujours accèder au serveur
+    &7et obtenir plein d'autres avantages
+
+    &bhttps://store.snkfrance.fr
+  no-permission: "Vous n'avez pas la permission de vous connecter à ce serveur"
+  wrong-version: "Veuillez vous connecter en version &b1.17.1&7 de minecraft."
+  refused: |
+    {title}&cConnexion non autorisée&r
+
+    &7Raison: {reason}&e&r
+  server-no-permission: "&cVous n'avez pas la permission suffisante pour rejoindre ce serveur."
+  server-maintenance: "&cCe serveur est actuellement en maintenance."
+  server-slots: "&cCe serveur est actuellement plein."
+  refused-title: "&cConnexion refusée !"
+  refused-subtitle: "&7Impossible de rejoindre le serveur"
+  name-already-used: "Présence d'un joueur utilisant déjà votre pseudo"
+  invalid-rank: "&cInvalid Rank Nickname"
+  data-error: |-
+    &cIl semble y avoir un problème lors du chargement de vos données
+
+    &7Code d'erreur: &bac865b
+
+# Proxy: server list of Minecraft
+motd:
+  version-name: "1.17.1 +"
+  version-hint: |-
+    &7Connectez-vous avec au minimum
+    &7la version &b1.17.1 &7de minecraft
+  welcome: "&6&lHey prêt à commencer l'aventure?"
+  more-information: "&7Plus d'informations: "
+  link: "&bhttps://discord.snkfrance.fr"
+  title: "                 &7&lSNK&9&lFr&f&lan&c&lce &8- &7Saison &6&l2"
+  subtitle: "      &f&oSNK France revient très prochainement"
+  outdated-title: "               &8&lSNKFrance &7- &8Saison &72"
+  outdated-subtitle: "    &7Connectez-vous en version &f1.17.1&7 et plus."
+
+# Proxy: queue
+queue:
+  priority: "&fVous êtes en file d'attente &aprioritaire&f !"
+  title: "File d'attente {dots}"
+  title-server: "File d'attente de {server} {dots}"
+  position: "&7Vous êtes en position &f#{position} &7sur {total}"
+  network-name: "SNK France"
+  maintenance-title: "&c{server} est en maintenance."
+  maintenance: "&8&l» &cLe serveur pour lequel vous êtes en file d'attente est passé en mode maintenance, consultez notre serveur discord pour vérifier si cette maintenance n'est que passagère, dans ce cas vous devriez bientôt reprendre la file d'attente dans votre position actuelle."
+  server-offline: "&cServeur {server} est hors-ligne"
+  unknown-server: "&cCe serveur n'existe pas ou n'est actuellement pas en ligne"
+  joined-network: "&8&l» &aVous êtes en file d'attente pour &7&lSNK&9&lFr&f&lan&c&lce &7!"
+  joined: "&8&l» &aVous êtes en file d'attente pour le serveur {server} !"
+  lobby-hint: "&7Vous pouvez effectuer la commande &f/lobby &7pour changer de serveur."
+
+# Chat, list of the players
+chat:
+  invalid-message: "&cMessage invalide !"
+  muted: "{prefix}&cVous ne pouvez plus parler jusqu'au {date}"
+  player-list-name: "{rank}&f{player}"
+  message: " &8&l» &7{color}{message}"
+  hover:
+    no-squad: "&c✘ Ne fait pas partie d'une escouade"
+    squad: "&7Membre de l'escouade &e{squad}"
+    player: |-
+      {player}
+      {squad}
+
+      &7Niveau de soldat: &b{soldier}
+
+      &8- &7Niveau d'agriculteur: &b{farmer}
+      &8- &7Niveau de mineur: &b{miner}
+      &8- &7Niveau de bûcheron: &b{lumberjack}
+      &8- &7Niveau de pêcheur: &b{fisher}
+
+      &8&l» &eNiveau total: &6{total}
+    army: |-
+      {army}
+      &7Ce joueur a rejoint ce corps d'armée
+  blocked-command: "&cVous ne pouvez pas exécuter cette action"
+
+# Proxy: /msg and /r
+private-messages:
+  player-offline: "&c&l✘ &cCe joueur n'est pas connecté."
+  to-yourself: "&c&l✘ &cVous ne pouvez pas envoyer un message à vous-même."
+  usage: "&c&l✘ &cMauvaise syntaxe, veuillez exécuter la commande /msg <pseudo> <votre message>."
+  target-offline: "&c&l✘ &cCe joueur n'est pas connecté"
+  disabled: "&c&l✘ &cCe joueur n'autorise pas ses messages privés"
+  sent: "&7▪ &eEnvoyé à &r{rank}{player} &8&l» &b{message}"
+  received: "&7▪ &eReçu de &r{rank}{player} &8&l» &b{message}"
+  no-conversation: "&c&l✘ &cVous n'avez pas de conversation en cours à laquelle répondre."
+  reply-usage: "&c&l✘ &cMauvaise syntaxe, veuillez exécuter la commande /r <votre message>."
+
+# Proxy: /link
+link:
+  success: "&aVotre code de connexion au site internet a été généré avec succès, vous pouvez à présent l'utiliser sur votre page de connexion pour créer votre compte"
+  code: "&eCode de connexion:  &b&l{code} &8(&7À ne pas partager&8)"
+
+# Spigot: /friends
+friends:
+  offline: "&cCe joueur n'est pas connecté"
+  unknown-player: "&cCe joueur n'existe pas"
+  usage: "&cMauvaise syntaxe, veuillez exécuter la commande /f {command} <pseudo>"
+  error: "&c&l✘ {message}"
+  already-friends: "&cVous êtes déjà amis avec ce joueur"
+  cooldown: "&cAttendez encore &b{seconds} &csecondes avant d'envoyer une nouvelle demande d'amis à ce joueur."
+  request-sent: "&8&l» &7Vous avez envoyé une demande d'ami au joueur &a{player} &7!"
+  request:
+    accept: "  &a[ &a✔ Accepter ]"
+    accept-hover: "&6&l» &fCliquez pour &aaccepter &fla demande d'amis du joueur &b{player}&f."
+    refuse: "  &c[ &c✘ Refuser ]"
+    refuse-hover: "&6&l» &fCliquez pour &crefuser &fla demande d'amis du joueur &b{player}&f."
+    subtitle: "Nouvelle demande d'amis !"
+    message: "&fVous avez une nouvelle demande d'amis de &b{player}&f."
+    toast: "Nouvelle demande d'amis de &a&l{player}&f."
+  title: "&a&lAmis"
+  accepted-by: "&8&l» &7Le joueur &b{player} &7a &aaccepté &7votre demande d'amis"
+  accepted: "&8&l» &7Vous êtes désormais amis avec le joueur &a{player}"
+  refused-by: "&8&l» &7Le joueur &b{player} &7a &crefusé &7votre demande d'amis."
+  refused: "&8&l» &7Vous avez &crefusé &7la demande d'amis du joueur &a{player}&7. Si vous souhaitez ne plus recevoir de demande d'amis de la part de ce joueur, effectuez la commande &a/ignore {player}&7."
+  no-request: "&cVous n'avez pas de requête d'amis en attente de ce joueur"
+  not-friends: "&cVous n'êtes pas amis avec ce joueur"
+  removed-by: "&8&l» &7Le joueur &c{player} &7vous a retiré de la liste de ses amis."
+  removed: "&8&l» &7Vous n'êtes plus en ami avec le joueur &c{player}"
+  not-in-game: "&cCe joueur n'est pas connecté sur un serveur de jeu"
+  list:
+    title: "  &a&lAmis &7- &fVos amis &7(1/{pages})"
+    empty: "  &cVous n'avez pas encore d'amis ..."
+    friend: " {status}&r {rank}{player}"
+    online: "&a∎"
+    offline: "&c∎"
+  help:
+    title: "  &a&lAmis &7- &fRencontrez d'autres joueurs !"
+    add: " &7• &f/f add &b[pseudo] &7- &7&oEnvoyer une demande d'ami"
+    accept: " &7• &f/f accept &b[pseudo] &7- &7&oAccepter une demande d'ami"
+    refuse: " &7• &f/f refuse &b[pseudo] &7- &7&oDécliner une demande d'ami"
+    remove: " &7• &f/f remove &b[pseudo] &7- &7&oSupprimer un ami"
+    settings: " &7• &f/f settings &7- &7&oGérer vos paramètres"
+    join: " &7• &f/f join &b[pseudo] &7- &7&oSe téléporter à un ami"
+    list: " &7• &f/f list &7- &7&oAfficher la liste de vos amis."
+
+# Spigot: /settings
+settings:
+  friends-requests:
+    name: "&e&lDemandes d'amis"
+    description: "&7Recevez des demandes d'amis d'autres joueurs."
+  allow-dm:
+    name: "&e&lMessages privés"
+    description: "&7Recevez des messages privés d'autres joueurs."
+  party-invites:
+    name: "&e&lInvitations de groupes"
+    description: "&7Recevez des invitations de groupes d'autres joueurs."
+  squad-invites:
+    name: "&e&lInvitations d'escouades"
+    description: "&7Recevez des invitations d'escouades d'autres joueurs."
+  pack-warning:
+    name: "&e&lAvertissements de pack"
+    description: "&7Recevez des avertissements de pack de texture non chargé."
+  friend-alerts:
+    name: "&e&lNotifications d'amis"
+    description: |-
+      &7Recevez des notifications lorsqu'un de vos amis
+      &7se connecte au serveur.
+  auto-join:
+    name: "&e&lJouer directement"
+    description: |-
+      &7Rejoindre un serveur de jeu directement
+      &7lors de votre connexion au serveur.
+  title: "Paramètres"
+  toggle: "&7Clique pour {action}"
+  disable: "&cdésactiver"
+  enable: "&aactiver"
+  allow: "&7Clique pour autoriser {group}"
+  everyone: "&atout le monde"
+  friends-only: "&dles amis seulement"
+  nobody: "&cpersonne"
+
+# Spigot: menus of the game profiles
+profile:
+  change-impossible: "&cImpossible de changer de profil actuellement"
+  game-server-only: "&cVeuillez exécuter cette commande sur un serveur de jeu"
+  choose:
+    title: "&rChoisir un profil"
+    no-army: "&c✘ Aucun corps d'armée"
+    loading: "&7..."
+    profile:
+      name: "&6&l{profile}"
+      description: |-
+        &7Joué il y a {elapsed}.
+
+        &f{army}
+
+        &8 - &7Niveau de Soldat: &b{level}
+        &8 - &7Temps de jeu: &e{playtime}
+
+        &8C'est quoi un profil de jeu ?
+        &7Un profil vous permet d'explorer
+        &7le monde de SNK France dans une unique
+        &7sauvegarde de votre jeu et progression.
+
+        &6&l» &eClique: &fJouer
+        &6&l» &eClique-droit: &cSupprimer
+
+        &8ID: {id}
+    create: "&a&lCréer un nouveau profil"
+    empty-slot: "&7Slot de profil vide"
+    locked-slot:
+      name: "&cSlot de profil non débloqué"
+      description: |-
+        &8Option premium
+
+        &7Envie de plus de profils ?
+        &7Obtenez ou améliorez un abonnement &b&lSUPERIEUR
+        &fsnkfrance.fr/store
+    edit:
+      name: "&e&lEditer un profil"
+      description: |-
+        &7Changez le nom et les paramètres de
+        &7vos profils déjà créés.
+
+        &6&l» &eClique: &fEditer les profils
+    deleted:
+      name: "&e&lProfils supprimés"
+      description: |-
+        &8Option premium
+
+        &7Une erreur ? Envie de récupérer un ancien
+        &7profil supprimé ? Obtenez un abonnement &b&lPREMIUM
+        &7pour accéder à vos profils supprimés
+        &fsnkfrance.fr/store
+
+        &6&l» &eClique: &fVoir les profils supprimés
+    quit:
+      name: "&c&lSe déconnecter"
+      description: "&7Retour au lobby"
+      message: "Déconnexion"
+  delete:
+    title: "Supprimer un profil"
+    confirm:
+      name: "&a&lConfirmer"
+      description: |-
+        &8Supprimer le profil
+
+        &7Vous ne pourrez pas le récupérer
+        &7plus tard sans abonnements.
+
+        &7Une erreur ? Envie de récupérer un ancien
+        &7profil supprimé ? Obtenez un abonnement &b&lPREMIUM
+        &7pour accéder à vos profils supprimés
+        &fsnkfrance.fr/store
+
+        &6&l» &eClique: &fSupprimer le profil
+    loading: "&7Chargement de vos données ..."
+    profile: "&c&l{profile}"
+    cancel:
+      name: "&c&lAnnuler"
+      description: |-
+        &8Ne pas supprimer
+
+        &6&l» &eClique: &fAnnuler
+  recover:
+    title: "&rRécupérer un profil"
+    profile:
+      name: "&c&l{profile} &c&larchivé"
+      description: |-
+        &7Supprimé il y a {elapsed}.
+
+        &7UUID: &8{id}
+
+        &6&l» &eClique: &fRécupérer
+    premium-only: "&cCette option est réservée aux joueurs &bPremium &cet plus. &3https://store.snkfrance.fr"
+    too-many: "&cSi vous récupérez ce profil, vous dépasserez votre limite. Veuillez en supprimer un pour pouvoir récupérer celui-ci."
+  edit:
+    title: "&rÉditer un profil"
+    profile:
+      name: "&3&lEditer {profile}"
+      description: |-
+        &7Joué il y a {elapsed}.
+
+        &7UUID: &8{id}
+
+        &6&l» &eClique: &fChanger le nom
+    name-too-short: "&cVeuillez entrer un nom de minimum 4 caractères."
+
+# Spigot: resource pack
+pack:
+  warnings-disabled: "&8&l» &7Vous avez &cdésactivé &7les avertissements de pack de texture non chargé !"
+  warnings-enabled: "&8&l» &7Vous avez &aactivé &7les avertissements de pack de texture non chargé !"
+  version: "&8Pack version: {version}"
+  unreachable: "&cImpossible de contacter le serveur de ressource pack ..."
+  success:
+    message: "&8&l» &aVous avez téléchargé le pack avec succès !"
+    title-black-screen: "&a&lSuccès☻"
+    subtitle: "&aDu chargement des textures"
+    title: "&a&lSuccès"
+  loading:
+    message: "&8&l» &bChargement des textures en cours..."
+    title: "&c&lRESTEZ CONNECTÉ !"
+    subtitle: "&7Chargement du pack de texture en cours ..."
+  refused:
+    title-black-screen: "&c&lOups☻"
+    subtitle: "&cVous avez refusé le pack de texture"
+    title: "&c&lOups"
+    message: "&c&l✘ &cVous avez refusé le pack de texture, besoin d'aide ? &bdiscord.gg/snkfrance"
+  retry: "&cFaites &b&l/pack &cpour réessayer de télécharger le pack ou activez-le dans les paramètres du serveur"
+  failed:
+    message: "&c&l✘ &cAvez-vous bien activé le pack de texture ? besoin d'aide ? &bdiscord.gg/snkfrance"
+    title: "&c&lOups"
+    subtitle: "&cImpossible de charger le pack de texture"
+
+# Nicknames: /nick
+nickname:
+  menu:
+    title: "Choisir un surnom"
+    disable:
+      name: "&c&lDésactiver"
+      description: |-
+        &7Vous êtes actuellement en mode surnom
+        &7désactivez-le pour modifier ce dernier
+
+        &8- &7Surnom: &b{nickname}
+
+        &6&l» &eClique: &fDésactiver
+    rank:
+      line: "&7❙ &f"
+      selected: " &8(&aSélectionné&8)"
+      name: "&e&lChoisir un grade"
+      description: |-
+        &7Sélectionnez un nouveau grade pour votre surnom.
+
+        {ranks}
+
+        &6&l» &eClique: &fModifier
+    name:
+      none: "&cAucun"
+      name: "&e&lChoisir un surnom"
+      description: |-
+        &7Les autres joueurs vont vous voir avec ce pseudonyme.
+
+        &8 - &7Surnom: &b{nickname}
+
+        &6&l» &eClique: &fModifier
+        &6&l» &eClique-molette: &fSurnom aléatoire
+    skin:
+      name: "&e&lSkin"
+      description: |-
+        &7Choisir votre apparence
+
+        &6&l» &eClique: &fSkin aléatoire
+        &6&l» &eClique-droit: &fChoisir
+    enable:
+      name: "&a&lActiver"
+      description: |-
+        &7Changez votre apparence et pseudonyme
+
+        &6&l» &eClique: &fActiver
+  title: "Surnom"
+  disabled:
+    subtitle: "Vous avez &cdésactivé&f le mode surnom"
+    line-1: "Les autres joueurs vous voient désormais sous votre vrai"
+    line-2: "pseudonyme et votre véritable apparence."
+  player-name: "{rank}&f{player}"
+  already-used: "&cImpossible ce nom est déjà pris par un autre joueur."
+  error: "&cUne erreur est apparue"
+  generating: "&8&l» &7Début de la procédure de génération du surnom..."
+  skin-error: "&cNous n'arrivons pas à générer un skin aléatoirement, veuillez réessayer de vous nick"
+  enabled:
+    button: "  &c[ ✘ Désactiver ]"
+    button-hover: "&6&l» &eClique pour désactiver le mode surnom"
+    subtitle: "Vous avez &aactivé&f le mode surnom"
+    line-1: "Les autres joueurs vous voient désormais"
+    line-2: "sous le pseudonyme &b{nickname} &f."
+
+# Squads: ranks
+squad-ranks:
+  chef:
+    name: "Chef"
+    display-name: "&c&lChef"
+  major:
+    name: "Major"
+    display-name: "&6&lMajor"
+  caporal:
+    name: "Caporal"
+    display-name: "&e&lCaporal"
+  member:
+    name: "Membre"
+    display-name: "&a&lMembre"
+  invite:
+    name: "Invité"
+    display-name: "&7&lInvité"
+  waiting:
+    name: "En attente"
+    display-name: "&f&lEn attente..."
+
+# Squads: permissions
+squad-permissions:
+  add-and-kick-members:
+    name: "&e&lAjouter/Kick des membres"
+    description: |-
+      &7Autoriser ou non à ce rang de pouvoir
+      &7ajouter ou supprimer des membres du clan
+  upgrade-members:
+    name: "&e&lGérer les membres"
+    description: |-
+      &7Autoriser ou non à ce rang de pouvoir
+      &7gérer les rangs des membres du clan
+  withdraw-money:
+    name: "&e&lRécupérer de l'argent"
+    description: |-
+      &7Autoriser ou non à ce rang de pouvoir
+      &7récupérer de l'argent dans la banque de clan.
+  update-clans:
+    name: "&e&lChanger le clan"
+    description: |-
+      &7Autoriser ou non à ce rang de pouvoir
+      &7acheter les améliorations et modifier
+      &7les paramètres du clan.
+  teleport-to-home:
+    name: "&e&lMaison"
+    description: |-
+      &7Autoriser ou non à ce rang de pouvoir
+      &7se téléporter à la maison de clan.
+
+# Squads: requests
+squad-requests:
+  pending:
+    name: "En attente"
+    color: "&b"
+  accepted:
+    name: "Accepté"
+    color: "&a"
+  declined:
+    name: "Refusé"
+    color: "&c"
+  archived:
+    name: "Archivé"
+    color: "&6"
+
+# Proxy: /clanchat
+squad-chat:
+  no-squad: "{prefix}&cErreur vous devez posséder un clan pour exécuter cette commande"
+  usage: "{prefix}&cVeuillez exécuter /clanchat <Votre message>"
+  message: "&7[&6&l{squad}&7] &e{player} &8&l» &f{message}"
+
+# Spigot: store
+store:
+  delivery:
+    prefix: "&e&lBOUTIQUE &8&l» &f"
+    already-owned: "Vous possédez déjà cette offre, vous avez donc récupéré &a {amount} Titan Coins&f."
+    cosmetic-already-owned: "Vous possédez déjà cette offre, vous avez donc récupéré &a{amount} Titan Coins&f."
+    thanks: "Vous avez reçu votre achat de la boutique en ligne avec succès. Merci de votre soutien!"
+  offer:
+    description: |-
+      {description}
+      &8 - &7Prix: &e{price} Titan Coins
+
+      &6&l» &eClique: &fAcheter
+  purchase:
+    title: "&e&lAcheter {offer} ?"
+    description: |-
+      &7Voulez-vous confirmer cet
+      &7achat en Titan Coins ?
+
+      &7Prix: &b{price} Titan Coins
+    cancelled: "&c&l✘ &cAchat annulé"
+    not-enough: "&c&l✘ &cVous n'avez pas assez de Titan Coins pour effectuer cet achat, vous devez obtenir encore &b{amount} TC &cpour obtenir cette offre."
+    thanks-title: "&6&lMerci !"
+    thanks-subtitle: "&7Vous soutenez SNK France !"
+    my-purchases: "  &a[ &aMes achats ]"
+    my-purchases-hover: "&6&l» &fCliquez pour accéder à vos achats pour les utiliser !"
+    store: "  &e[ &eBoutique ]"
+    store-hover: "&6&l» &fCliquez pour accéder à la boutique en ligne &estore.snkfrance.fr"
+    discord: "  &9[ &9Discord ]"
+    discord-hover: "&6&l» &fCliquez pour accéder au discord de SNK France &9discord.snkfrance.fr"
+    subtitle: "Merci de votre achat"
+    line-1: "Merci de soutenir SNK France !"
+    line-2: "Utilisez votre offre dans le menu de vos achats."
+    toast: "Achat &e{offer}"
+  name: "Boutique"
+  offers:
+    degrade:
+      name: "&6&lPasse de dégradation"
+      no-army: "&c&l✘ &cVous n'avez pas de corps d'armée actuellement"
+      success: "&8&l» &7Votre corps d'armée a été &créinitialisé &7avec &asuccès&7."
+    unknown: "Offre non trouvée"
+    booster:
+      name: "&a&l{booster}"
+      description: |-
+        &8Booster
+
+        &8 - &7Duration: &b{minutes} minutes
+    chest:
+      description: |-
+        &8Caisse
+        {content}
+      pack-content: |
+        &7Cette offre contient:
+        &7 + &a&l3X &fCaisse &c&lColossale
+        &7 + &a&l2X &fCaisse &3&lBestiale
+        &7 + &a&l1X &fCaisse &5&lOriginelle
+      received: "&aVous avez récupéré votre crate"
+    cosmetic:
+      name: "&6&l{cosmetic}"
+      description: |-
+        &8Cosmétique
+
+        {discount}
+      discount: " &a&l {percent}% &7de réduction grâce à votre grade.\n  &8&m{price} Titan Coins\n"
+      already-owned: "&c&l✘ &cVous possédez déjà ce cosmétique."
+      disabled: "&8&l» &7Vous avez &cdésactivé &7votre cosmétique actuel"
+      item:
+        name: "&6&lCosmétique"
+        cosmetic: "&7Cosmétique: &b{cosmetic}"
+        hint: "&8Retirez-le dans votre boutique. &e/use"
+      enabled: "&8&l» &7Vous avez &aactivé &7le cosmétique &b{cosmetic}."
+    rank:
+      description: |-
+        &8Grade
+
+        &7 - &7Durée: &b{duration}
+      one-month: "1 mois"
+      days: "{days} jours"
+      life: "&fÀ vie"
+      already-owned: "&c&l✘ &cVous possédez déjà un grade supérieur ou égal à celui-ci"
+      reconnect: "&8&l» &aDéconnectez et reconnectez-vous pour assurer le changement de votre grade."
+  categories:
+    booster:
+      name: "Boosters"
+      description: |-
+        &7Augmentez vos capacités et grimpez les rangs
+        &7avec des boosters spécialement conçus pour
+        &7accélérer votre progression.
+    rank:
+      name: "Grades"
+      description: |-
+        &7Accédez aux grades légendaires pour débloquer
+        &7des privilèges uniques et imposer votre suprématie
+        &7face aux titans.
+    chests:
+      name: "Caisses"
+      description: |-
+        Obtenez des récompenses aléatoires,
+        &7des armes puissantes et bien plus encore
+        &7pour renforcer votre arsenal !
+    cosmetics:
+      name: "Cosmétiques"
+      description: |-
+        Personnalisez votre personnage avec des skins
+        &7, accessoires et effets visuels inspirés de l'univers
+        &7SNK pour un look unique en pleine bataille
+        &7contre les titans.
+    degrade:
+      name: "Passe de dégradation"
+      description: |
+        &7Permet de changer de corps d'armée
+        &7sur votre profil
+  tags:
+    new: "&a&lNOUVEAU !"
+    famous: "&d&lPOPULAIRE !"
+    reduction: "&c&lREDUC !"
+  title: "Boutique - {category}"
+  home:
+    name: "Accueil"
+    item: "{color}Accueil"
+    description: |-
+      &7Découvrez les offres populaires
+      &7et en tendance en ce moment
+
+      &8Boutique en ligne
+      &7Vous n'avez pas assez de Titan Coins
+      &7pour effectuer votre achat ?
+      &7Achetez-en sur la boutique !
+      &7Et profitez d'offres et de réductions exclusives.
+
+      &7Lien: &bhttps://store.snkfrance.fr
+  selected-color: "&8&l» &6&l"
+  category-color: "&e&l"
+  open-category: "accéder à cette catégorie"
+  wallet:
+    name: "&e&lBourse"
+    description: |-
+      &7Voici le montant de
+      &7vos Titan Coins collectées
+
+       &8- &7Solde: &b{amount} ⛁
+
+      &8Comment en avoir ?
+      &7Vous pouvez en récupérer
+      &7lorsque vous échangez des
+      &7objets avec d'autres joueurs à
+      &7l'hôtel des ventes et grâce à la boutique
+
+      &6&l» &eClique: &fAcheter des Titan Coins
+  my-purchases:
+    name: "&3&lMes achats"
+    description: |-
+      &7Accédez à vos précédents achats en boutique
+      &7et utilisez-les à votre guise à tout moment!
+
+      &6&l» &eClique: &fAccéder à mes achats
+  category-description: "&7{description}"
+  advantages:
+    support:
+      name: "&6&lAvantages Grade Soutien"
+      description: |-
+        &7L'offre inclut ces différents
+        &7avantages.
+
+        &8Avantages
+        &7- &fSoutien SNK France: &c❤
+        &7- &fPréfixe: {rank-prefix}
+        &7- &fFile d'attente prioritaire: &a✔
+        &7- &fAccès aux mondes prioritaires: &c✘
+        &7- &fRécupérer tous les 14 jours: &eUne caisse Bestiale
+        &7- &fLimite de profils de jeu: &a5 &8(+3)
+        &7- &fLimite de pages de banque: &a5 &8(+3)
+        &7- &fLimite d'amis: &a10 &8(+5)
+        &7- &fLimite d'objets en ventes à l'HDV: &a4 &8(+2)
+        &7- &fRéduction des taxes de l'HDV: &a-30%
+        &7- &fRéduction du prix des cosmétiques: &a-15%
+        &7- &fPas de perte de streak quotidienne: &c✘
+        &7- &fPas de perte de ressources à la mort: &c✘
+        &7- &fPas d'attente entre les téléportations: &c✘
+        &7- &fPas de restriction de téléportations: &c✘
+        &7- &fRécupération des profils supprimés: &c✘
+        &7- &fAnnonce des boosters entre les mondes: &c✘
+        &7- &fAccès aux bêtas privées: &c✘
+    premium:
+      name: "&6&lAvantages Grade Premium"
+      description: |-
+        &7L'offre inclut ces différents
+        &7avantages.
+
+        &8Avantages
+        &7- &fSoutien SNK France: &c❤❤
+        &7- &fPréfixe: {rank-prefix}
+        &7- &fFile d'attente prioritaire: &a✔
+        &7- &fAccès aux mondes prioritaires: &a✔
+        &7- &fRécupérer tous les 14 jours: &6Une caisse Colossale
+        &7- &fLimite de profils de jeu: &a8 &8(+5)
+        &7- &fLimite de page de banque: &a7 &8(+5)
+        &7- &fLimite d'amis: &a20 &8(+15)
+        &7- &fLimite d'objets en ventes à l'HDV: &a5 &8(+3)
+        &7- &fRéduction des taxes de l'HDV: &a-50%
+        &7- &fRéduction du prix des cosmétiques: &a-30%
+        &7- &fPas de perte de streak quotidienne: &a✔
+        &7- &fPas de perte de ressources à la mort: &a✔
+        &7- &fPas d'attente entre les téléportations: &a✔
+        &7- &fPas de restriction de téléportations: &c✘
+        &7- &fRécupération des profils supprimés: &a✔
+        &7- &fAnnonce des boosters entre les mondes: &c✘
+        &7- &fAccès aux bêtas privées: &c✘
+    subscriber:
+      name: "&6&lAvantages Grade Subscriber"
+      description: |-
+        &7L'offre inclut ces différents
+        &7avantages.
+
+        &8Avantages
+        &7- &fSoutien SNK France: &c❤❤❤
+        &7- &fPréfixe: {rank-prefix}
+        &7- &fFile d'attente prioritaire: &a✔
+        &7- &fAccès aux mondes prioritaires: &a✔
+        &7- &fRécupérer tous les 14 jours: &6Une caisse originelle
+        &7- &fLimite de profils de jeu: &a11 &8(+8)
+        &7- &fLimite de page de banque: &a12 &8(+10)
+        &7- &fLimite d'amis: &a30 &8(+25)
+        &7- &fLimite d'objets en ventes à l'HDV: &a10 &8(+8)
+        &7- &fRéduction des taxes de l'HDV: &a-100%
+        &7- &fRéduction du prix des cosmétiques: &a-50%
+        &7- &fPas de perte de streak quotidienne: &a✔
+        &7- &fPas de perte de ressources à la mort: &a✔
+        &7- &fPas d'attente entre les téléportations: &a✔
+        &7- &fPas de restriction de téléportations: &a✔
+        &7- &fRécupération des profils supprimés: &a✔
+        &7- &fAnnonce des boosters entre les mondes: &a✔
+        &7- &fAccès aux bêtas privées: &a✔
+        &7- &fAccès au /nick: &7Bientôt
+  rewards:
+    name: "&a&lRécupérer les caisses gradées"
+    description: |-
+      &7Tous les 14 jours, les gradés reçoivent
+      &7des caisses à utiliser directement !
+  buy-coins:
+    subtitle: "Acheter des Titan Coins"
+    button: "  &b[ ➼ Accès à la boutique ]"
+    button-hover: "&6&l» &fRedirection vers la boutique internet "
+    line-1: "Vous n'avez pas assez de Titan Coins pour effectuer"
+    line-2: "votre achat ? Achetez-en sur la boutique !"
+  boosters:
+    soldier-booster-2: "XP Double de Combat"
+    jobs-booster-2: "XP Double de Métiers"
+    open-booster-1-5: "+ 50% d'XP de Combat"
+    free-dungeon-booster: "Entrées de donjon gratuites"
+  chests:
+    colossal:
+      color: "&c&l"
+      name: "Caisse Colossale"
+    bestial:
+      color: "&3&l"
+      name: "Caisse Bestiale"
+    original:
+      color: "&5&l"
+      name: "Caisse Originelle"
+    pack:
+      color: "&6&l"
+      name: "Pack de ravitaillement"
+  cosmetics:
+    echarpe: "Écharpe de Mikassa"
+    cape: "Cape du bataillon d'exploration"
+    lunettes: "Lunettes d'Hanji"
+    couronne: "Couronne d'Historia"
+    eren-key: "Clé d'Eren"
+  ranks:
+    support:
+      color: "&a&l"
+      name: "Soutien"
+    premium:
+      color: "&e&l"
+      name: "Premium"
+    subscriber:
+      color: "&6&l"
+      name: "Subscriber"
+    life-time-support:
+      color: "&a&l"
+      name: "Soutien à vie"
+    life-time-premium:
+      color: "&e&l"
+      name: "Premium à vie"
+    life-time-subscriber:
+      color: "&6&l"
+      name: "Subscriber à vie"
+
+# Spigot: /collectible, purchases of the player
+purchases:
+  title: "Vos achats - Page {page}"
+  back: "&6&l» &eRetour à la boutique"
+  none: "&cAucun achat disponible ..."
+  history:
+    previous: |+
+      &f... Page précédente &8&l«
+
+    offer: "&8 - &b"
+    elapsed: "&7 Il y a "
+    used: " &8(&cUtilisé&8)"
+    next: "\n&8&l» &fPage suivante ..."
+    name: "&e&lHistorique d'achats"
+    description: |-
+      &7Vos derniers achats boutiques:
+
+      {purchases}
+
+      &6&l» &eClique: &fPage suivante
+      &6&l» &eClique-droit: &fPage précédente
+  offer:
+    description: |-
+      {description}
+
+      &7Acheté il y a {elapsed}
+    not-here: "&c&l✘ &cVous ne pouvez pas utiliser cette offre sur ce serveur"
+    actions:
+      booster: "activer le booster"
+      chest: "récupérer la clé"
+      cosmetic: "activer/désactiver votre cosmétique"
+    space-1: "&cFaites attention à avoir de la place dans votre"
+    space-2: "&cinventaire pour récupérer la clé de la caisse"
+
+# Spigot: /reward
+rewards:
+  none: "&c&l✘ &cVous n'avez pas de caisses à récupérer"
+  received: "&8&l» &7Vous avez reçu vos récompenses : "
+  item: "&8+ &71 X {name}"
+  cooldown: "&c&l✘ &cVous devez attendre encore &b{time} &cpour récupérer vos récompenses"
+
+# Spigot: confirmation of a purchase
+confirmation:
+  refuse:
+    name: "&c&lRefuser"
+    description: "&7Cliquez pour refuser"
+    button: "&c&l✘ Refuser"
+  accept:
+    name: "&a&lConfirmer"
+    description: "&7Cliquez pour confirmer"
+    button: "&a&l✔ Confirmer"
+
+# Spigot: boosters, /merci
+booster:
+  started: "&8&l» &7Un booster &a{booster} &7a été lancé dans le monde &e{server}&7 par &b{player}"
+  thanks:
+    none: "&c&l✘ &cIl n'y a pas de booster actif sur ce monde."
+    already: "&c&l✘ &cVous avez déjà remercié ce booster."
+    yourself: "&c&l✘ &cVous ne pouvez pas remercier votre propre booster."
+    sent: "&8&l» &7Vous avez remercié &b{player} &7d'avoir lancé un booster &a{booster}&7 sur ce monde."
+    received: "&8&l» &e{player} &7vous a remercié pour votre booster &8( &b+ 1 Titan Coins &8)"
+    hint: "   &7Tapez &b/merci &7pour remercier le booster !"
+    hint-hover: "&eCliquez pour remercier le boost"
+  bar: "&7Booster &3{booster} &8- &7Temps restant: &b{minutes}m"
+  expired: "&8&l» &7Le booster actuel a expiré !"
+  already-active: "&c&l✘ &cIl y a déjà un boost activé sur ce monde"
+  launched: "&8&l» &b{player} &7vient de lancer un booster sur ce monde : &a{booster}"
+  toast: "Booster &a{booster}"
+
+# Sanctions: kinds
+sanction-types:
+  ban: "Ban"
+  mute: "Rendre muet"
+  warn: "Avertissement"
+  kick: "Expulsé"
+
+# Sanctions: categories of the menu
+sanction-categories:
+  message: "Messages"
+  gameplay: "Gameplay"
+  cheat: "Triche"
+  abuse: "Abus"
+
+# Sanctions: screen displayed to a banned or kicked player
+sanction-screen:
+  title: "&4&lSNK FRANCE NETWORK"
+  type: "\n&r&cVous avez été {type}"
+  reason: "\n\n&r&7Raison: &e{reason}"
+  permanent: "\n&r&7Expiration: &cSanction définitive"
+  expiration: "\n&r&7Expiration: &c{date}"
+  appeal: "\n\n&r&7S'agit-il d'une erreur ? Faites une réclamation"
+  appeal-link: "\n&r&bdiscord.gg/snkfrance"
+  id: "\n&7ID Sanction: {id} \n&8(&7Ne partagez pas votre ID de sanction&8)"
+
+# Sanctions: menu
+sanction-menu:
+  title: "Sanctionner"
+
+# Proxy: /ban, /mute, /kick, /unban, /unmute
+punish:
+  cancel-usage: "Syntax: /{command} <pseudo>"
+  cancelled: "La personne se nommant: {player} est maintenant {action}."
+  cancel-failed: "Impossible de {action}: {player}"
+  unban-action: "unBan"
+  unmute-action: "unMute"
+  ban:
+    arguments: "<pseudo> <temps> <raison>"
+    already: "Erreur, le joueur est déjà ban."
+    notification: "{prefix}Le modérateur &d{moderator} &7a ban l'utilisateur &a{player} &7jusqu'au {date} pour raison: {reason}."
+  invalid-duration: "Erreur: {duration} n'est pas une durée valide"
+  error: "Désolé, une erreur est survenue"
+  kick:
+    arguments: "<pseudo> <raison>"
+    player-not-found: "Erreur: Le joueur: {player} n'a pas été trouvé"
+    no-permission: "Erreur vous n'avez pas la permission."
+    success: "Le joueur: {player} a été kick."
+  mute:
+    arguments: "<pseudo> <temps> <raison>"
+    already: "Erreur, le joueur est déjà mute."
+    notification: "{prefix}Le modérateur &d{moderator} &7a mute l'utilisateur &a{player} &7jusqu'au {date} pour raison: {reason}."
+  usage: "Syntax: /{command} {arguments}"
+  forbidden-characters: "Les caractères { et } sont interdits d'utilisation dans les raisons"
+
+# Moderation mode: /mod, /vanish
+moderation:
+  target-reset: "&aCible reset"
+  target-left: "&8&l» &7Votre cible &c{player}&7 s'est déconnectée de ce serveur."
+  follow: "    &a[ ➼ Suivre]"
+  target-selected: "&8&l» &7Vous avez sélectionné le joueur &a{player}&7."
+  inventory-restored: "&8&l» &7Demande de récupération de votre inventaire en cours..."
+  inventory-saved: "&8&l» &7Demande de sauvegarde de votre inventaire en cours..."
+  profile-selected: "&8&l» &aProfil modération sélectionné"
+  disabled:
+    title: "&cMode modération désactivé"
+    message: "&8&l» &7Vous avez &cdésactivé &7le mode modération."
+  enabled:
+    title: "&aMode modération activé"
+    message: "&8&l» &7Vous avez &aactivé &7le mode modération."
+  vanish:
+    enabled:
+      title: "&cVous êtes à présent invisible"
+      message: "&8&l» &7Vous avez &aactivé &7le mode vanish."
+    disabled:
+      title: "&aVous êtes à présent visible"
+      message: "&8&l» &7Vous avez &cdésactivé &7le mode vanish."
+    item: "&d&lVanish &7({state}&7) &8- &7Clique-droit"
+    item-disabled: "&cdésactivé"
+    item-enabled: "&aactivé"
+  status:
+    target: "&fCible: &a&l{player}   &fHP: &a&l{health}%   &fDistance: &a&l{distance}m   &fGelé: &c&lNON"
+    moderation-invisible: "&cVous êtes en mode modération & Invisible"
+    moderation-visible: "&aVous êtes en mode modération & Visible"
+    invisible: "&cVous êtes actuellement invisible !"
+  no-target: "&c&l✘ &cVous devez viser un joueur pour effectuer cette action"
+
+# Spigot: items of the moderators
+moderator-tools:
+  player-finder: "&a&lSe téléporter &8- &7Clique-droit"
+  player-info: "&6&lInfos & Historique &8- &7Clique-droit"
+  sanction-book: "&c&lSanctionner &8- &7Clique-droit"
+  server-finder: "&e&lChanger de serveur &8- &7Clique-droit"
+  vanish-toggle: "&d&lVanish &7(&aactivé&7) &8- &7Clique-droit"
+  inventory: "&e&lInventaire &8- &7Clique-droit"
+  freeze: "&b&lFreeze &8- &7Clique-droit"
+
+# Items of the moderators, for the other plugins
+moderator-items:
+  random-teleport: "&6Téléportation aléatoire &7(Clique droit)"
+  information: "&bInformations &7(Clique droit)"
+  sanctions: "&dHistorique sanctions &7(Clique droit)"
+  anti-knockback: "&6Anti-KB"
+  change-server: "&aChanger de serveur"
+  cps-counter: "&cCompteur de CPS &7(Clique droit)"
+  inventory: "&eInventaires &7(Clique droit)"
+  freeze: "&3Freeze le joueur &7(Clique droit)"
+
+# Spigot: item which shows the information of a player
+player-information:
+  summary: " &a[ ➼ Résumé]"
+  connections: "  &e[ ➼ Connexions]"
+  history: "  &6[ ➼ Historique]"
+  anticheat: "  &c[ ➼ AC]"
+  title: "  &7» &e&lInformations de {player}"
+
+# Spigot: item which teleports to a player
+player-finder:
+  none: "&c&l✘ &cAucun joueur trouvé"
+  teleporting: "&8&l» &7Téléportation en cours sur le joueur &a{player}"
+  title: "Chercheur de joueurs"
+  player:
+    name: "&f{rank} {player}"
+    yourself: "&cVous-même"
+    description: |-
+      &7Serveur: &a{server}
+
+      &6&l» &eClique: &fSe téléporter
+
+# Spigot: item which moves to another server
+server-finder:
+  category-title: "Serveurs {category}"
+  back: "&eRetour"
+  none: "&cAucun serveurs"
+  server:
+    name: "&a{server}"
+    description: "\n&7Joueurs: &b{players}\n&7Status: &e{status}\n\n&6&l» &eSe connecter"
+  title: "Serveurs"
+  category:
+    name: "&e&l{category}"
+    auth: "Auth"
+    lobby: "Lobby"
+    main: "World"
+    dev: "Dev"
+    event: "Event"
+    queue: "Queue"
+    unknown: "Unknown"
+
+# Proxy: /infos
+infos:
+  value-no: "&cNon ✘"
+  usage-error: "Erreur de syntaxe, utilisez : /info (Joueur) (Non obligatoire: login/ban/mute/kick/warn)"
+  type-usage: "{prefix}&cErreur de syntaxe, utilisez : /info (Joueur) (Non obligatoire: ban/mute/kick/warn)"
+  summary:
+    title: "  &7» &e&lInformations:"
+    name: "&7・ &rPseudo &f&l» &b{player}&r"
+    rank: "&7・ &rGrade&7 &f&l» &r{rank}&r"
+    uuid: "&7・ &rUUID&7 &f&l» &e{uuid}&r"
+    premium: "&7・ &rPremium&7 &f&l» {value}"
+    version: "&7・ &rVersion &f&l» &e{version}"
+    connected: "&7・ &rConnecté&7&f&l » {value}&r"
+    money: "&7・ &rSolde&7 &f&l» &b{amount} €&r"
+    squad: "&7・ &rEscouade&7 &f&l» &6{squad}"
+    server: "&7・ &rServeur&7 &f&l» &6{server}"
+    state: "&7・ &rEtat &f&l» &cBanni {banned} / &cMute {muted}&r"
+  value-yes: "&aOui ✓"
+  none: "&cAucun ✘"
+  check: "&a✓"
+  cross: "&c✘"
+  login:
+    title: "  &7» &e&lInformations de connexion:"
+    last-address: "&7・ &rDernière IP&7 &f&l» &c{address}"
+    first-address: "&7・ &rPremière IP&7 &f&l» &c{address}"
+    last-connection: "&7・ &rDernière Connexion&7 &f&l» &b{date}"
+    first-connection: "&7・ &rPremière Connexion&7 &f&l» &b{date}"
+    no-shared-address: "&7・ &rComptes sur la même IP&7 &f&l» &cAucun ✘"
+    shared-address: "&7・ &rComptes sur la même IP&7 &f&l» "
+    account: "&b{player}&7, "
+    account-hover: "&fAfficher les informations de: &b{player}"
+  date: "{date} &7(Il y a {elapsed})"
+  sanctions:
+    title: "  &7» &6&lSanctions"
+    none: "{prefix}&cAucune sanction listée"
+    type-title: "  &7» &6&lSanctions {type}\n"
+    footer: "\n\n&7&o{count} sanctions listées pour l'utilisateur {player}"
+    number: "\n&7&l▪ &e&lSanction #{number}:"
+    id: "\n&7   ・ &fSanction ID &f&l» &d{id}"
+    type: "\n&7   ・ &fType &f&l» &d{type}"
+    moderator: "\n&7   ・ &fModérateur &f&l» &9{moderator}"
+    date: "\n&7   ・ &fDate &f&l» &a{date}"
+    until: "\n&7   ・ &fJusqu'au &f&l» &a{date}"
+    reason: "\n&7   ・ &fRaison &f&l» &c{reason}"
+    cancelled: "\n&7   ・ &fAnnulée &f&l» &b{value}"
+    unknown-date: "&cInconnue"
+
+# Proxy: /whois
+whois:
+  title: "  &7» &6&lListe des joueurs:"
+  server: "\n&7&l   ▪ &e&l{server}{count}"
+  player-color: "&f"
+  player-separator: "&7, "
+  players: "\n&7      ・{players}"
+  moderators: "\n&7      ・{players}"
+  unknown-server: "&cCe serveur n'existe pas !"
+  server-title: "  &7» &6&l{server}{count}"
+  player: "\n&7      ・ &f{rank}{player}{moderation}{version}"
+  count: " &7({count})"
+  moderation: " &7(&cModération&7)"
+  vanish: " &7(&cVanish&7)"
+  version: " &7- &e{version}"
+
+# Proxy: /stafflist
+staff-list:
+  title: "  &7» &e&lStaff connecté(s): &b&l{count}"
+  player: "&7 - &f{rank} {player} &7| &fServeur &b{server} &8{moderation}{vanish}"
+  moderation: "Mode modération "
+  vanish: "Vanish"
+
+# Proxy: chat of the staff
+staff-chat:
+  no-permission: "&cVous n'avez pas la permission d'effectuer cette commande."
+  usage: "&5Syntax: /{command}&a (message)"
+  message: "&4&l[&c&lStaff&4&l] &r{player} &8&l» &b{message}"
+
+# Proxy: /move
+move:
+  unknown-server: "&aCe serveur n'existe pas"
+  title: "  &7» &6&lListe des serveurs;"
+  server: "&7 - &f{server} &7| &b{cached} &fen cache &7| &b{online} &fen ligne"
+
+# Messages sent to the moderators when a server starts or stops
+network:
+  server-registered: "&fServer &b{server}&f is now registered and &aavailable &f! &8#{id}"
+  server-unavailable: "&fServer &b{server}&f is now &cunavailable &f! &8#{id}"
+  server-requested: "&fServer &b{server}&f creation requested &f!"
+  notification: "&e&lHelios &8&l» {message}"
+  server-starting: "&e&lHelios &8&l» &fProvided server &b{server}&f is &astarting&f ..."
+  server-stopping: "&e&lHelios &8&l» &fProvided server &b{server}&f is &cstopping&f ..."
+
+# Spigot: /api
+network-command:
+  advancements-sent: "&aAdvancmeents sent!"
+  invalid-argument: "&cArgument invalide"
+  rank-changed: "&aRank set à {rank} pour le joueur {player}"
+  squad-usage: "&c/api squad <Squad> <Save/Show>"
+  unknown-squad: "&cAucune escouade trouvée"
+  squad-saved: "&cSauvegardé avec succès !"
+  invalid-server-type: "&cInvalid server type"
+  invalid-task: "&cInvalid task"
+  server-creation: "&aDemande de création du serveur de type &b{type}&a."
+  unknown-server: "&cCe serveur n'est pas enregistré"
+  server-stop: "&aDemande d'arrêt du serveur &b{server}&a."
+  slots-changed: "&aSlots changé à &b{slots} &apour le serveur &b{server}&a."
+  maintenance-changed: "&aMaintenance changée à &b{value} &apour le serveur &b{server}&a."
+  power-changed: "&aPower minimum d'accès changé à &b{power} &apour le serveur &b{server}&a."
+  server:
+    title: "  &7» &e&lInformations Serveur"
+    name: "&7・ &rNom: &a{server}"
+    type: "&7・ &rType: &a{type}"
+    players: "&7・ &rJoueurs &8(Cache)&7: &b{online}&7/&8{slots}"
+    port: "&7・ &rPort: &b{port}"
+    node: "&7・ &rNode: &e{node}"
+    status: "&7・ &rStatus: &a{status}"
+    power: "&7・ &rPower: &a{power}"
+  api:
+    collecting: "&7Collecte des données en cours..."
+    title: "  &7» &e&lInformations API:"
+    response-time: "&7・ &rAPI Response Time &f&l» &b{time} ms"
+    player-cache: "&7・ &rPlayer cache size: &b{size}"
+    server-cache: "&7・ &rServer cache size: &b{size}"
+    synchronization: "&7・ &rServer synchronization: {state}"
+    active: "&a&lACTIVE"
+    inactive: "&c&lINACTIVE"
+
+# Proxy: /dynamix
+nodes:
+  server-closed: "Serveur fermé"
+  shutting-down-node: "&cShutting down node {node}"
+  shutting-down-server: "&cShutting down server {server} on node {node}"
+  server-down: "&aDown server {server} on node {node}"
+
+# Proxy: /maintenance
+maintenance:
+  usage: "&c/maintenance <Toggle/Add/Remove> <Server> <Player/Ip/Prefix>"
+  add-usage: "&c/maintenance add <Server> <Player/Ip/Prefix> <Value>"
+  toggle-usage: "&c/maintenance toggle <Server>"
+  toggled: "&7Vous avez {state} &7la maintenance avec succès sur le serveur &b{server}"
+  disabled: "&cdésactivé"
+  enabled: "&aactivé"
+
+# Proxy: /proxy
+proxies:
+  queue-updated: "&aQueue Update!"
+  usage: "{prefix}&cErreur : Veuillez utiliser : /proxy <load/remove> <Ip> <Server> <Port>"
+  already-loaded: "{prefix}&cErreur : Ce serveur est déjà chargé"
+  added: "{prefix}&7le serveur &a{server}&7 a été ajouté au proxy avec succès."
+  remove-usage: "{prefix}&cErreur : Veuillez utiliser : /proxy <load/remove> <Server>"
+  not-loaded: "&cErreur : Ce serveur n'est pas chargé"
+  removed: "{prefix}&7le serveur &c{server}&7 a été supprimé du proxy avec succès."
+
+# Proxy: /cacheapi
+cache:
+  usage: "Erreur de syntaxe, utilisez : /cacheapi (arguments)"
+  squads-cleared: "CLEARING WITH SUCCESS SQUADS"
+
+# Saved worlds: /syncworld
+syncworld:
+  usage: "&c/syncworld <save/load/last/info> <...>"
+  error: "&cError: {error}"
+  test-titan: "&c&lTitan"
+  load:
+    usage: "&cError: /syncworld load <world_uuid> <template> <world_name>"
+    invalid-id: "&cError: Invalid world uuid"
+    invalid-template: "&cError: Invalid template"
+    downloaded: "&aFile downloaded"
+    unzipped: "&aFile unzipped"
+  info:
+    usage: "&cError: /syncworld info <world_uuid>"
+    title: "&6&lWorld {world}"
+  save:
+    usage: "&cError: /syncworld save <world_name> <world_type> <world_about>"
+    invalid-name: "&cError: Invalid world name"
+  last:
+    usage: "&cError: /syncworld last <world_type>"
+    title: "&6&lLast world {type}"
+    invalid-type: "&cError: Invalid world type"
+  value: "&e{name}&7: &b{value}"
+  copy: "&eCopier"

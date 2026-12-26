@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-16 0 1000 700" width="1000" height="700" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img" aria-label="Architecture of the network: players connect to BungeeCord proxies, which send them to Spigot game servers. Every server shares its live data in Redis and its durable data in MySQL.">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6e7681"/></marker></defs>
+<rect x="240.0" y="14" width="300" height="52" rx="26" fill="#161b22" stroke="#6e7681" stroke-width="1.5"/>
+<text x="390.0" y="37" font-size="15.5" font-weight="700" fill="#e6edf3" text-anchor="middle" >Players</text>
+<text x="390.0" y="55" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle" >Java and Bedrock editions</text>
+<path d="M390.0 66V101" fill="none" stroke="#6e7681" stroke-width="2.6"  marker-end="url(#a)" />
+<rect x="20" y="106" width="740" height="136" rx="14" fill="#111d33" stroke="#5b8def" stroke-width="1.5"/>
+<text x="40" y="135" font-size="16" font-weight="700" fill="#5b8def" text-anchor="start" >Proxies</text>
+<text x="740" y="135" font-size="13" font-weight="400" fill="#9198a1" text-anchor="end" >BungeeCord + SNK Core</text>
+<rect x="40.0" y="148" width="164" height="76" rx="9" fill="#161b22" stroke="#3d444d"/>
+<text x="122.0" y="173" font-size="14.5" font-weight="600" fill="#e6edf3" text-anchor="middle" >Login checks</text>
+<text x="122.0" y="193" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle" >ranks, bans, version,</text>
+<text x="122.0" y="210" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle" >maintenance</text>
+<rect x="218.66666666666666" y="148" width="164" height="76" rx="9" fill="#161b22" stroke="#3d444d"/>
+<text x="300.66666666666663" y="173" font-size="14.5" font-weight="600" fill="#e6edf3" text-anchor="middle" >Load balancer</text>
+<text x="300.66666666666663" y="193" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle" >server of each kind</text>
+<text x="300.66666666666663" y="210" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle" >with fewest players</text>
+<rect x="397.3333333333333" y="148" width="164" height="76" rx="9" fill="#161b22" stroke="#3d444d"/>
+<text x="479.3333333333333" y="173" font-size="14.5" font-weight="600" fill="#e6edf3" text-anchor="middle" >Limbo</text>
+<text x="479.3333333333333" y="193" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle" >virtual server</text>
+<text x="479.3333333333333" y="210" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle" >for the queues</text>
+<rect x="576.0" y="148" width="164" height="76" rx="9" fill="#161b22" stroke="#3d444d"/>
+<text x="658.0" y="173" font-size="14.5" font-weight="600" fill="#e6edf3" text-anchor="middle" >Network commands</text>
+<text x="658.0" y="193" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle" >/msg, /ban, /infos</text>
+<text x="658.0" y="210" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle" >chat of the staff</text>
+<path d="M390.0 242V287" fill="none" stroke="#6e7681" stroke-width="2.6"  marker-end="url(#a)" />
+<rect x="398.0" y="255" width="276.59999999999997" height="18" rx="4" fill="#0d1117"/>
+<text x="404.0" y="268" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="start" >moves the player without disconnecting him</text>
+<rect x="20" y="292" width="740" height="152" rx="14" fill="#10231a" stroke="#4fb06a" stroke-width="1.5"/>
+<text x="40" y="321" font-size="16" font-weight="700" fill="#4fb06a" text-anchor="start" >Game servers</text>
+<text x="740" y="321" font-size="13" font-weight="400" fill="#9198a1" text-anchor="end" >Spigot 1.17.1 + SNK Core</text>
+<rect x="40.0" y="346" width="164" height="76" rx="9" fill="#161b22" stroke="#3d444d"/>
+<text x="122.0" y="371" font-size="14.5" font-weight="600" fill="#e6edf3" text-anchor="middle" >Auth</text>
+<text x="122.0" y="391" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle" >login or register</text>
+<text x="122.0" y="408" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle" >before anything else</text>
+<rect x="226.66666666666666" y="338" width="156" height="76" rx="9" fill="#161b22" stroke="#3d444d"/>
+<rect x="222.66666666666666" y="342" width="156" height="76" rx="9" fill="#161b22" stroke="#3d444d"/>
+<rect x="218.66666666666666" y="346" width="156" height="76" rx="9" fill="#161b22" stroke="#3d444d"/>
+<text x="296.66666666666663" y="371" font-size="14.5" font-weight="600" fill="#e6edf3" text-anchor="middle" >Lobby</text>
+<text x="296.66666666666663" y="391" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle" >first stop</text>
+<text x="296.66666666666663" y="408" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle" >of the players</text>
+<rect x="405.3333333333333" y="338" width="156" height="76" rx="9" fill="#161b22" stroke="#3d444d"/>
+<rect x="401.3333333333333" y="342" width="156" height="76" rx="9" fill="#161b22" stroke="#3d444d"/>
+<rect x="397.3333333333333" y="346" width="156" height="76" rx="9" fill="#161b22" stroke="#3d444d"/>
+<text x="475.3333333333333" y="371" font-size="14.5" font-weight="600" fill="#e6edf3" text-anchor="middle" >World</text>
+<text x="475.3333333333333" y="391" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle" >game worlds, with</text>
+<text x="475.3333333333333" y="408" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle" >the gameplay plugins</text>
+<rect x="576.0" y="346" width="164" height="76" rx="9" fill="#161b22" stroke="#3d444d"/>
+<text x="658.0" y="371" font-size="14.5" font-weight="600" fill="#e6edf3" text-anchor="middle" >Event, Build, Dev</text>
+<text x="658.0" y="391" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle" >temporary or</text>
+<text x="658.0" y="408" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle" >private servers</text>
+<rect x="20" y="522" width="740" height="156" rx="14" fill="#2b1615" stroke="#e5705c" stroke-width="1.5"/>
+<text x="40" y="551" font-size="16" font-weight="700" fill="#e5705c" text-anchor="start" >Shared data</text>
+<text x="740" y="551" font-size="13" font-weight="400" fill="#9198a1" text-anchor="end" >the same for every server</text>
+<rect x="40" y="566" width="340" height="94" rx="9" fill="#161b22" stroke="#e5705c"/>
+<text x="210.0" y="591" font-size="14.5" font-weight="600" fill="#e6edf3" text-anchor="middle" >Redis</text>
+<text x="210.0" y="611" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle" >live data: players, servers, squads, queues</text>
+<text x="210.0" y="628" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle" >messages between the servers</text>
+<text x="210.0" y="645" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle" >optional replica on each machine for the reads</text>
+<rect x="400" y="566" width="340" height="94" rx="9" fill="#161b22" stroke="#e5705c"/>
+<text x="570.0" y="591" font-size="14.5" font-weight="600" fill="#e6edf3" text-anchor="middle" >MySQL</text>
+<text x="570.0" y="611" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle" >durable data: accounts, game profiles, purchases,</text>
+<text x="570.0" y="628" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle" >friends, squads, sanctions</text>
+<text x="570.0" y="645" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle" >accessed through the repositories</text>
+<path d="M210 444V517" fill="none" stroke="#6e7681" stroke-width="1.8"  marker-end="url(#a)" marker-start='url(#a)'/>
+<rect x="128.4" y="473" width="163.2" height="18" rx="4" fill="#0d1117"/>
+<text x="210" y="486" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle" >reads, writes, publishes</text>
+<path d="M570 444V517" fill="none" stroke="#6e7681" stroke-width="1.8"  marker-end="url(#a)" marker-start='url(#a)'/>
+<rect x="516.75" y="473" width="106.5" height="18" rx="4" fill="#0d1117"/>
+<text x="570" y="486" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle" >loads and saves</text>
+<rect x="800" y="106" width="180" height="76" rx="12" fill="#151b23" stroke="#6e7681" stroke-dasharray="5 4"/>
+<text x="890.0" y="132" font-size="14.5" font-weight="600" fill="#e6edf3" text-anchor="middle" >Online store</text>
+<text x="890.0" y="152" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle" >purchases delivered</text>
+<text x="890.0" y="169" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle" >in the game</text>
+<rect x="800" y="230" width="180" height="94" rx="12" fill="#151b23" stroke="#6e7681" stroke-dasharray="5 4"/>
+<text x="890.0" y="256" font-size="14.5" font-weight="600" fill="#e6edf3" text-anchor="middle" >CloudNet 3</text>
+<text x="890.0" y="276" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle" >starts and stops</text>
+<text x="890.0" y="293" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle" >the proxies and servers</text>
+<text x="890.0" y="310" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle" >from templates</text>
+<rect x="800" y="364" width="180" height="80" rx="12" fill="#151b23" stroke="#6e7681" stroke-dasharray="5 4"/>
+<text x="890.0" y="390" font-size="14.5" font-weight="600" fill="#e6edf3" text-anchor="middle" >Web API</text>
+<text x="890.0" y="410" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle" >saved worlds</text>
+<text x="890.0" y="427" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle" >and resource packs</text>
+<path d="M800 144H765" fill="none" stroke="#6e7681" stroke-width="1.8" stroke-dasharray='5 5' marker-end="url(#a)" />
+<path d="M800 262H780V222H765" fill="none" stroke="#6e7681" stroke-width="1.8" stroke-dasharray='5 5' marker-end="url(#a)" />
+<path d="M800 292H780V322H765" fill="none" stroke="#6e7681" stroke-width="1.8" stroke-dasharray='5 5' marker-end="url(#a)" />
+<path d="M800 404H765" fill="none" stroke="#6e7681" stroke-width="1.8" stroke-dasharray='5 5' marker-end="url(#a)" />
+<path d="M15 200H-4V600H15" fill="none" stroke="#6e7681" stroke-width="1.8" marker-end="url(#a)" marker-start="url(#a)"/>
+</svg>

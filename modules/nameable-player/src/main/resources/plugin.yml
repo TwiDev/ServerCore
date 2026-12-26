@@ -1,0 +1,12 @@
+name: snk-nameable-player
+author: TwiDev
+version: 1.0.0
+main: eu.snk.modules.nameable.spigot.NameableSpigot
+# The API and the messages are in the main plugin
+depend:
+  - SNK-CORE
+  - ProtocolLib
+
+commands:
+  nick:
+    description: Rename yourself
